@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Меню — Зернятко Кав'ярня Луцьк</title>
+<meta name="description" content="Меню кав'ярні Зернятко: еспресо-напої, фільтрова кава, матча, чаї, авторські десерти та легкі закуски. Ціни в Луцьку.">
+<meta name="keywords" content="меню кав'ярні Луцьк, кава меню, десерти, фільтрова кава, матча лате Луцьк">
+<meta property="og:title" content="Меню — Зернятко">
+<meta property="og:description" content="Повне меню кав'ярні Зернятко: кава, чай, десерти та закуски.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zerniatko.com.ua/menu">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- БЛОК 1: ХЕДЕР -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><ellipse cx="20" cy="22" rx="14" ry="10" fill="#3D2B1F" opacity="0.15"/><path d="M10 20 Q12 10 20 8 Q28 10 30 20 Q28 30 20 32 Q12 30 10 20Z" fill="#3D2B1F"/><path d="M16 16 Q18 12 20 14 Q22 16 20 20 Q18 22 16 20 Q15 18 16 16Z" fill="#C8956C"/></svg>
+      <span class="logo-text">Зернятко</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Головна</a>
+      <a href="menu.html" class="nav-link active">Меню</a>
+      <a href="about.html" class="nav-link">Про нас</a>
+      <a href="gallery.html" class="nav-link">Галерея</a>
+      <a href="contact.html" class="nav-link">Контакти</a>
+    </nav>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- БЛОК 2: PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <p class="section-eyebrow">Кав'ярня Зернятко</p>
+    <h1>Наше меню</h1>
+    <p>Свіжа кава, авторські десерти та легкі закуски щодня.</p>
+  </div>
+</section>
+
+<!-- БЛОК 3: ЕСПРЕСО-НАПОЇ -->
+<section class="menu-section">
+  <div class="container">
+    <h2 class="menu-category-title">Еспресо-напої</h2>
+    <p class="menu-category-sub">Основа — свіжообсмажений бленд Ethiopia + Brazil. Молоко на вибір: коров'яче, вівсяне, мигдальне.</p>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-item-info"><h4>Еспресо</h4><p>30 мл, подається з газованою водою</p></div><span class="menu-item-price">45 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Доппіо</h4><p>60 мл, подвійна порція</p></div><span class="menu-item-price">60 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Американо</h4><p>200 мл / 300 мл</p></div><span class="menu-item-price">55 / 65 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Капучино</h4><p>200 мл, класична рецептура</p></div><span class="menu-item-price">70 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Лате</h4><p>300 мл, ніжна піна</p></div><span class="menu-item-price">75 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Флет Вайт</h4><p>160 мл, насичений смак</p></div><span class="menu-item-price">75 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Кортадо</h4><p>120 мл, еспресо з рівною кількістю молока</p></div><span class="menu-item-price">70 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Рафе</h4><p>200 мл, збитий з вершками та ваніллю</p></div><span class="menu-item-price">85 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Еспресо-тонік</h4><p>200 мл, подається з льодом</p></div><span class="menu-item-price">90 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Айс-лате</h4><p>350 мл, холодна версія класики</p></div><span class="menu-item-price">85 грн</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 4: АЛЬТЕРНАТИВНА КАВА -->
+<section class="menu-section">
+  <div class="container">
+    <h2 class="menu-category-title">Фільтрова та альтернативна кава</h2>
+    <p class="menu-category-sub">Одиночний орджин. Пор Овер, Аеропрес, Кемекс — метод на вибір.</p>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-item-info"><h4>Пор Овер V60</h4><p>250 мл, Ethiopia Yirgacheffe</p></div><span class="menu-item-price">105 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Аеропрес</h4><p>250 мл, Colombia Huila</p></div><span class="menu-item-price">105 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Кемекс</h4><p>350 мл, Kenya AA</p></div><span class="menu-item-price">120 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Фільтр дня</h4><p>300 мл, сорт змінюється щотижня</p></div><span class="menu-item-price">85 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Колд Брю</h4><p>350 мл, 18 год холодного заварювання</p></div><span class="menu-item-price">110 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Нітро Колд Брю</h4><p>250 мл, насичений азотом</p></div><span class="menu-item-price">130 грн</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 5: ЧАЙ ТА МАТЧА -->
+<section class="menu-section">
+  <div class="container">
+    <h2 class="menu-category-title">Чай, матча та какао</h2>
+    <p class="menu-category-sub">Листовий чай, церемоніальна матча та бельгійське какао.</p>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-item-info"><h4>Матча Лате</h4><p>300 мл, Uji matcha + молоко</p></div><span class="menu-item-price">95 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Айс-матча</h4><p>350 мл, з льодом</p></div><span class="menu-item-price">100 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Чорний чай</h4><p>400 мл, Assam TGFOP</p></div><span class="menu-item-price">55 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Зелений чай</h4><p>400 мл, Sencha японська</p></div><span class="menu-item-price">60 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Чай з молоком</h4><p>300 мл, масала або чорний</p></div><span class="menu-item-price">70 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Гарячий шоколад</h4><p>250 мл, 70% бельгійський шоколад</p></div><span class="menu-item-price">90 грн</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 6: ДЕСЕРТИ -->
+<section class="menu-section">
+  <div class="container">
+    <h2 class="menu-category-title">Десерти власного виробництва</h2>
+    <p class="menu-category-sub">Готуємо щодня зранку. Без консервантів та штучних барвників.</p>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-item-info"><h4>Брауні з вишнею</h4><p>Темний шоколад, вишня, ганаш</p></div><span class="menu-item-price">85 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Чізкейк класичний</h4><p>Крем-сир, пісочна основа, ягоди</p></div><span class="menu-item-price">95 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Круасан масляний</h4><p>Листкове тісто, 48 годин ферментації</p></div><span class="menu-item-price">65 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Круасан мигдальний</h4><p>З кремом фрнажіпан та мигдалем</p></div><span class="menu-item-price">85 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Морквяний кекс</h4><p>Морква, горіхи пекан, вершковий крем</p></div><span class="menu-item-price">80 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Тарт з лимоном</h4><p>Lemon curd, меренга, крихке тісто</p></div><span class="menu-item-price">90 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Кукі з шоколадом</h4><p>Великий, м'який, з розтопленим шоколадом</p></div><span class="menu-item-price">45 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Бабка кавова</h4><p>Дріжджовий кекс просочений еспресо</p></div><span class="menu-item-price">75 грн</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 7: ЗАКУСКИ -->
+<section class="menu-section">
+  <div class="container">
+    <h2 class="menu-category-title">Закуски та сендвічі</h2>
+    <p class="menu-category-sub">Легка їжа для тих, хто поєднує каву з роботою або зустріччю.</p>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-item-info"><h4>Тост з авокадо</h4><p>Хліб на заквасці, авокадо, яйце пашот, мікрозелень</p></div><span class="menu-item-price">145 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Сендвіч з індичкою</h4><p>Бріош, індичка, руккола, дижонська гірчиця</p></div><span class="menu-item-price">135 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Тост з рікоттою</h4><p>Рікотта, мед, горіхи, чабрець</p></div><span class="menu-item-price">110 грн</span></div>
+      <div class="menu-item"><div class="menu-item-info"><h4>Грецький сендвіч</h4><p>Питний хліб, фета, томат, олива, огірок</p></div><span class="menu-item-price">120 грн</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 8: АЛЕРГЕНИ + FOOTER NOTICE + ФУТЕР -->
+<section class="menu-section" style="padding-bottom: 40px;">
+  <div class="container">
+    <div style="background: #F5E6C8; border-radius: 12px; padding: 28px 32px; max-width: 700px;">
+      <h3 style="font-family: var(--font-display); font-size: 20px; margin-bottom: 10px;">Алергени та дієтичні вподобання</h3>
+      <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 8px;">Будь ласка, повідомте баристу про алергію або спеціальні дієтичні потреби. Ми намагаємося задовольнити кожного гостя.</p>
+      <p style="color: var(--text-muted); font-size: 14px;"><strong>Безлактозний</strong> варіант: вівсяне або мигдальне молоко (+15 грн). <strong>Без глютену</strong>: ряд позицій доступний, уточнюйте у персоналу.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <div class="cta-text">
+      <h2>Хочеш скуштувати прямо зараз?</h2>
+      <p>Пн–Пт: 7:30–21:00 &nbsp;|&nbsp; Сб–Нд: 8:00–22:00</p>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-lg">Знайти нас</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg class="logo-icon" viewBox="0 0 40 40" fill="none"><path d="M10 20 Q12 10 20 8 Q28 10 30 20 Q28 30 20 32 Q12 30 10 20Z" fill="#C8956C"/><path d="M16 16 Q18 12 20 14 Q22 16 20 20 Q18 22 16 20 Q15 18 16 16Z" fill="#F5E6C8"/></svg><span class="logo-text">Зернятко</span></a>
+      <p>Артизанська кав'ярня<br>у серці Луцька.</p>
+    </div>
+    <div class="footer-links"><h4>Навігація</h4><a href="index.html">Головна</a><a href="menu.html">Меню</a><a href="about.html">Про нас</a><a href="gallery.html">Галерея</a><a href="contact.html">Контакти</a></div>
+    <div class="footer-links"><h4>Контакти</h4><a href="#">вул. Шопена, 12, Луцьк</a><a href="tel:+380501234567">+38 050 123 45 67</a><a href="mailto:hello@zerniatko.com.ua">hello@zerniatko.com.ua</a></div>
+    <div class="footer-social"><h4>Соцмережі</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <div class="footer-bottom container"><p>© 2025 Зернятко. Всі права захищені.</p></div>
+</footer>
+<script>function toggleMenu(){document.querySelector('.nav').classList.toggle('open');}</script>
+</body>
+</html>
